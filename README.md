@@ -22,7 +22,7 @@
 
 ### About Me
 
-I'm **aliReza** (`@alfredafard`), a developer and tech journalist focused on Linux systems, desktop experiences, and practical automation.
+I'm **aliReza asadolahiFard** (`@alfredafard`), a developer and tech journalist who looks upon to become a great software engineer in his life.
 
 Most of my time goes into building things close to the system and the desktop:
 
@@ -31,7 +31,7 @@ Most of my time goes into building things close to the system and the desktop:
 - **Serverless & AI Tooling:** Telegram management and Gemini AI bots running on Cloudflare Workers and D1 (SQLite).
 - **Tech Journalism & Docs:** Writing clear technical guides and bilingual (English/Persian) documentation.
 
-<sub>Also contributing to <a href="https://github.com/parchlinux">Parch Linux</a>.</sub>
+<sub>Also working on <a href="https://github.com/parchlinux">Parch Linux</a>.</sub>
 
 ---
 
@@ -50,10 +50,6 @@ Most of my time goes into building things close to the system and the desktop:
 <div align="center">
   <img src="https://skillicons.dev/icons?i=rust,ts,py,qt,bash,c,linux,arch,gtk,cloudflare,sqlite,nodejs,git&perline=13" alt="Tech Stack Icons" />
 </div>
-
-<p align="center">
-  <sub>Also working with: <b>Hyprland</b> · <b>Quickshell / QML</b> · <b>Labwc</b> · <b>Libadwaita</b> · <b>rEFInd / GRUB / UEFI</b> · <b>Secure Boot & UKI</b> · <b>PKGBUILD</b> · <b>Btrfs</b> · <b>rclone / S3</b> · <b>Gemini AI</b></sub>
-</p>
 
 ---
 
