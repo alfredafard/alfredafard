@@ -31,6 +31,8 @@ Most of my time goes into building things close to the system and the desktop:
 - **Serverless & AI Tooling:** Telegram management and Gemini AI bots running on Cloudflare Workers and D1 (SQLite).
 - **Tech Journalism & Docs:** Writing clear technical guides and bilingual (English/Persian) documentation.
 
+<sub>Also contributing to <a href="https://github.com/parchlinux">Parch Linux</a>.</sub>
+
 ---
 
 ### Featured Projects
