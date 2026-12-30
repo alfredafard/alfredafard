@@ -41,7 +41,7 @@ Most of my time goes into building things close to the system and the desktop:
 | :--- | :--- | :--- |
 | **[AlfredShell](https://github.com/alfredafard/alfredshell)** | `QML` · `Shell` · `Python` | Material You desktop shell for **Hyprland (0.57+)** built with Quickshell — Minimal & Islands bars, multi-mode launcher, Jalali calendar, weather, and live workspace overview. |
 | **[Alfredo Bot](https://github.com/alfredafard/alfredobot)** | `TypeScript` · `Workers` · `D1` | Serverless Telegram group & channel manager powered by **Cloudflare Workers** and **Google Gemini AI** (chat, voice STT, summaries, anti-treason guard, scheduled jobs). |
-| **[m3-materia](https://github.com/alfredafard/m3-materia)** | `KDE` · `Material 3` | Material 3 design fork of the Materia KDE theme. |
+| **[parch-installer](https://github.com/parchlinux/parch-installer)** | `Rust` · `GTK4` · `Libadwaita` | Native system installer with privilege-separated backend, Btrfs/LUKS2/LVM2/RAID partitioning, rEFInd & GRUB bootloaders, and multilingual RTL UI. |
 
 ---
 
