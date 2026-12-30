@@ -33,6 +33,8 @@ Most of my time goes into building things close to the system and the desktop:
 
 <sub>Also working on <a href="https://github.com/parchlinux">Parch Linux</a>.</sub>
 
+I always code and develop with most minimalism an logical way that i can to make the best that I can , And I would.
+
 ---
 
 ### Featured Projects
