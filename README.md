@@ -56,14 +56,8 @@ Most of my time goes into building things close to the system and the desktop:
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=alfredafard&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=alfredafard&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=cbd5e1" alt="Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=alfredafard&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=alfredafard&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=alfredafard&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&dates=64748b" alt="GitHub Streak" />
 </div>
 
 <br />
