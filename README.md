@@ -50,7 +50,7 @@ I always code and develop with most minimalism an logical way that i can to make
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,ts,py,qt,bash,c,linux,arch,gtk,cloudflare,sqlite,nodejs,git&perline=13" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,py,qt,bash,linux,arch,gtk,cloudflare,sqlite,nodejs,git&perline=13" alt="Tech Stack Icons" />
 </div>
 
 ---
